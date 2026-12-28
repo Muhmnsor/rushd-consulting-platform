@@ -402,6 +402,7 @@ body.rushd-portal-page {
 	color: #60646b;
 	text-decoration: none;
 	transition: 160ms ease;
+	scroll-margin-block: 12px;
 }
 
 .rushd-nav-link:hover {
